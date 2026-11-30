@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "pixywerewolf",
+  "version": "${version}",
+  "name": "PIXY WEREWOLF",
+  "description": "Werewolf superpower mod: Summoning Domain with two hunting Werewolf Beasts, and a humanoid Werewolf Transformation with superhuman punches.",
+  "authors": ["Pixy"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.pixy.werewolf.PixyWerewolf"],
+    "client": ["com.pixy.werewolf.client.PixyWerewolfClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
